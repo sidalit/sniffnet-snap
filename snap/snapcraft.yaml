@@ -9,10 +9,13 @@ description: |
   Capture live traffic or analyze saved packet captures, filter traffic,
   export reports and set notifications with a native desktop interface.
 
-  Saved-capture analysis works out of the box. Live capture needs the
-  network-control and network-observe interfaces connected and Sniffnet run
-  as root; see the project page for the steps. Host process attribution is
-  unavailable under strict confinement.
+  Saved-capture analysis works out of the box. For live capture, connect:
+
+     sudo snap connect sniffnet:network-control
+     sudo snap connect sniffnet:network-observe
+
+  Then run Sniffnet as root, following the display setup in the README.
+  Host process attribution is unavailable under strict confinement.
 license: MIT OR Apache-2.0
 grade: stable
 confinement: strict
