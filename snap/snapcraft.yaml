@@ -42,6 +42,7 @@ apps:
       - network
       - network-control
       - network-observe
+      - network-status
       - removable-media
 
 parts:
