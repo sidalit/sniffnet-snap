@@ -84,4 +84,4 @@ snapcraft pack
 
 ## License
 
-Snap packaging: [MIT](LICENSE).
+Snap packaging: [MIT](https://github.com/sidalit/sniffnet-snap/blob/main/LICENSE).
