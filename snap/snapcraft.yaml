@@ -1,6 +1,6 @@
 name: sniffnet
 base: core26
-version: '1.5.1'
+version: '1.6.0'
 title: Sniffnet
 icon: snap/gui/sniffnet.png
 summary: Monitor network traffic and analyze packet capture files
